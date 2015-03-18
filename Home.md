@@ -28,4 +28,4 @@ cf. stackshare, git/github, docker.
 
 http://www.phptherightway.com/, en français : http://eilgin.github.io/php-the-right-way/
 
-
+Autoloading, Namespaces, Composer, 
