@@ -1,6 +1,6 @@
 # Plan
 
-1. Bonnes pratiques et fondamentaux du développement web et PHP  
+1. Bonnes pratiques et fondamentaux du développement Web et PHP  
 Installation de l’environnement de travail.
 
 2. [2 séances] Construire son propre framework avec (les composants) symfony2  
@@ -9,4 +9,23 @@ _ou comment réinventer la roue avec à disposition : la chambre à air, les jan
 3. Refaire le portfolio avec le microframework [Silex](http://silex.sensiolabs.org/)
 
 4. Démo du framework symfony2 complet (Entité Doctrine, admin Sonata, ...)
+
+
+# Bonnes pratiques et fondamentaux du développement Web et PHP
+
+## Points sur les connaissances acquises
+
+## Les outils et technologies
+
+cf. stackshare, git/github, docker.
+
+## HTTP (et HTTP/2)
+
+* http://symfony.com/doc/current/book/http_fundamentals.html
+* http://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
+
+## Les bonne pratiques
+
+http://www.phptherightway.com/, en français : http://eilgin.github.io/php-the-right-way/
+
 
